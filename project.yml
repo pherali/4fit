@@ -1,0 +1,21 @@
+name: FourFit
+options:
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  FourFit:
+    type: application
+    platform: iOS
+    sources: [FourFit]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.pherali.fourfit
+        SWIFT_VERSION: "5.0"
+        CODE_SIGNING_ALLOWED: NO
+    info:
+      path: FourFit/Info.plist
+      properties:
+        CFBundleDisplayName: 4fit
+        UILaunchScreen: {}
+        NSLocationWhenInUseUsageDescription: Verify your presence during an exercise session.
+        UIBackgroundModes: [location]
